@@ -16,7 +16,6 @@ import Strategy.ShoppingCart;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== Демонстрация всех паттернов ===\n");
 
         System.out.println("1. Стратегия:");
         ShoppingCart cart = new ShoppingCart();
